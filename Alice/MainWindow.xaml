@@ -1,0 +1,23 @@
+﻿<Window x:Class="Alice.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Alice"
+        mc:Ignorable="d"
+        Title="奈亚语翻译器" Height="400" Width="450"
+        ResizeMode="NoResize">
+    <Grid>
+        <Grid.Background>
+            <ImageBrush ImageSource="/ari.png" Opacity="0.25"/>
+        </Grid.Background>
+        <Button Content="关于" HorizontalAlignment="Left" Margin="10,10,0,0" VerticalAlignment="Top" Width="50" Click="About"/>
+        <StackPanel/>
+        <TextBox x:Name="target" TextWrapping="Wrap" Margin="100,105,100,205" TextChanged="Target"/>
+        <Label Content="要转换的内容：" HorizontalAlignment="Left" Margin="100,80,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.479,-0.762"/>
+        <TextBox x:Name="display" TextWrapping="Wrap" Margin="100,205,100,105" Text="" IsReadOnly="True"/>
+        <Label Content="结果：" HorizontalAlignment="Left" Margin="100,185,0,0" VerticalAlignment="Top"/>
+        <Label Content="人类可读语言 -> 奈亚语" HorizontalAlignment="Left" Margin="100,36,0,0" VerticalAlignment="Top"/>
+
+    </Grid>
+</Window>
