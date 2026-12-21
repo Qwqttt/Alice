@@ -9,15 +9,16 @@
         ResizeMode="NoResize">
     <Grid>
         <Grid.Background>
-            <ImageBrush ImageSource="/ari.png" Opacity="0.25"/>
+            <ImageBrush ImageSource="/Assets/ari.png" Opacity="0.25"/>
         </Grid.Background>
         <Button Content="关于" HorizontalAlignment="Left" Margin="10,10,0,0" VerticalAlignment="Top" Width="50" Click="About"/>
-        <StackPanel/>
-        <TextBox x:Name="target" TextWrapping="Wrap" Margin="100,105,100,205" TextChanged="Target"/>
-        <Label Content="要转换的内容：" HorizontalAlignment="Left" Margin="100,80,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.479,-0.762"/>
-        <TextBox x:Name="display" TextWrapping="Wrap" Margin="100,205,100,105" Text="" IsReadOnly="True"/>
-        <Label Content="结果：" HorizontalAlignment="Left" Margin="100,185,0,0" VerticalAlignment="Top"/>
-        <Label Content="人类可读语言 -> 奈亚语" HorizontalAlignment="Left" Margin="100,36,0,0" VerticalAlignment="Top"/>
+        <Button Content="模式切换" HorizontalAlignment="Left" Margin="244,36,0,0" VerticalAlignment="Top" Width="55" Height="25" Click="Mode_Change"/>
 
+        <TextBox x:Name="display" TextWrapping="Wrap" Margin="100,205,100,105" Text="" IsReadOnly="True"/>
+        <TextBox x:Name="target" TextWrapping="Wrap" Margin="100,105,100,205" TextChanged="Target"/>
+
+        <Label Content="要转换的内容：" HorizontalAlignment="Left" Margin="100,80,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.479,-0.762"/>
+        <Label Content="结果：" HorizontalAlignment="Left" Margin="100,185,0,0" VerticalAlignment="Top"/>
+        <Label x:Name="Mode_Label" Content="人类可读语言 -> 奈亚语" HorizontalAlignment="Left" Margin="100,36,0,0" VerticalAlignment="Top"/>
     </Grid>
 </Window>

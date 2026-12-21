@@ -8,8 +8,13 @@
         Title="关于" Height="300" Width="350">
     <Grid>
         <Grid.Background>
-            <ImageBrush ImageSource="/blacksouls.png" Opacity="0.25"/>
+            <ImageBrush x:Name="Background" ImageSource="/Assets/blacksouls.png" Opacity="0.25"/>
         </Grid.Background>
+        <Label x:Name="Version" Content="奈亚语翻译器 v2.0.0" HorizontalAlignment="Center" Margin="0,45,0,0" VerticalAlignment="Top" Height="35" Width="190" FontSize="20"/>
+        <TextBlock TextWrapping="Wrap" Text="基于MIT协议开源的文字加密工具
+                   所有背景图像由 寿司勇者トロ 绘制" HorizontalAlignment="Center" Margin="0,80,0,129" Width="190"/>
+        <Label Content="我们的仓库：github/Qwqttt/Alice" HorizontalAlignment="Left" Margin="10,250,0,0" VerticalAlignment="Top"/>
+
 
     </Grid>
 </Window>

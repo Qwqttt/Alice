@@ -23,6 +23,7 @@ namespace Alice
     {
         private static readonly Encoding Utf8 = Encoding.UTF8;
         private static readonly Encoding ShiftJis = Encoding.GetEncoding("shift_jis");
+        private static bool Mode = false;
         public MainWindow()
         {
             InitializeComponent();
@@ -38,8 +39,28 @@ namespace Alice
         private void Target(object sender, TextChangedEventArgs e)
         {
             String text = target.Text;
-            byte[] Utf8_Bytes = Utf8.GetBytes(text);
-            display.Text = ShiftJis.GetString(Utf8_Bytes);
+            if (Mode)
+            {
+                byte[] ShiftJis_Bytes = ShiftJis.GetBytes(text);
+                display.Text = Utf8.GetString(ShiftJis_Bytes);
+            }
+            else
+            {
+                byte[] Utf8_Bytes = Utf8.GetBytes(text);
+                display.Text = ShiftJis.GetString(Utf8_Bytes);
+            }
+        }
+
+        private void Mode_Change(object sender, RoutedEventArgs e)
+        {
+            Mode = !Mode;
+            if (Mode)
+            {
+                Mode_Label.Content = "奈亚语 -> 人类可读语言";
+            } else
+            {
+                Mode_Label.Content = "人类可读语言 -> 奈亚语";
+            }
         }
     }
 }
